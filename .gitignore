@@ -1,0 +1,8 @@
+# Generated monitoring data
+/output/
+
+# Temporary Excel files
+~$*.xlsx
+
+# Original workbook with local configuration
+/sample-output/*.xlsx
