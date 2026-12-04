@@ -48,6 +48,9 @@ Task Scheduler → PowerShell → TXT / CSV → Excel Dashboard
 The original project included automated Excel dashboard
 refresh. Retesting this feature was limited by an inactive
 Microsoft Office licence.
+### Excel Dashboard
+
+![Historical Excel Dashboard](sample-output/dashboard.png)
 
 ## Usage
 
